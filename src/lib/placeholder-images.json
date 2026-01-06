@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "Abstract image representing global connection and voting",
+      "imageUrl": "https://images.unsplash.com/photo-1663427929868-3941f957bb36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnbG9iYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc2NzYyMTA1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "global network"
+    },
+    {
+      "id": "candidate-1",
+      "description": "Profile picture of candidate Evelyn Reed",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NzY3NzY4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "candidate-2",
+      "description": "Profile picture of candidate Kenji Tanaka",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njc2ODE4NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "candidate-3",
+      "description": "Profile picture of candidate Aisha Bello",
+      "imageUrl": "https://images.unsplash.com/photo-1562337404-3044c84ac061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMHNtaWxlfGVufDB8fHx8MTc2NzY4MDI0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smile"
+    },
+    {
+      "id": "candidate-4",
+      "description": "Profile picture of candidate Mateo Garcia",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzY3NzE4NTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man professional"
+    },
+    {
+      "id": "candidate-1-gallery-1",
+      "description": "Evelyn Reed at a conference",
+      "imageUrl": "https://images.unsplash.com/photo-1564247556387-6e97f44aa0cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBjb25mZXJlbmNlfGVufDB8fHx8MTc2NzcxODU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman conference"
+    },
+    {
+      "id": "candidate-1-gallery-2",
+      "description": "Evelyn Reed meeting people",
+      "imageUrl": "https://images.unsplash.com/photo-1759757739718-b2ab45c3d6f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMGNvbW11bml0eXxlbnwwfHx8fDE3Njc3MTg1NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman community"
+    },
+    {
+      "id": "candidate-2-gallery-1",
+      "description": "Kenji Tanaka giving a speech",
+      "imageUrl": "https://images.unsplash.com/photo-1560523160-754a9e25c68f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBzcGVlY2h8ZW58MHx8fHwxNzY3NzE4NTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man speech"
+    },
+    {
+      "id": "candidate-2-gallery-2",
+      "description": "Kenji Tanaka in a technology lab",
+      "imageUrl": "https://images.unsplash.com/photo-1579912436616-f74ceee1ae07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc2NzY5NDI4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man technology"
+    },
+    {
+      "id": "candidate-3-gallery-1",
+      "description": "Aisha Bello working on environmental project",
+      "imageUrl": "https://images.unsplash.com/photo-1646651531633-d923c489437a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGVudmlyb25tZW50fGVufDB8fHx8MTc2NzcxODU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman environment"
+    },
+    {
+      "id": "candidate-3-gallery-2",
+      "description": "Aisha Bello at a school",
+      "imageUrl": "https://images.unsplash.com/photo-1578402027442-b0d03cd2c0a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGVkdWNhdGlvbnxlbnwwfHx8fDE3Njc3MTg1NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman education"
+    },
+    {
+      "id": "candidate-4-gallery-1",
+      "description": "Mateo Garcia at a healthcare facility",
+      "imageUrl": "https://images.unsplash.com/photo-1613204802774-d1f57c648abf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBoZWFsdGhjYXJlfGVufDB8fHx8MTc2NzcxODU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man healthcare"
+    },
+    {
+      "id": "candidate-4-gallery-2",
+      "description": "Mateo Garcia reviewing infrastructure plans",
+      "imageUrl": "https://images.unsplash.com/photo-1653898684620-76435b44b89e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBpbmZyYXN0cnVjdHVyZXxlbnwwfHx8fDE3Njc3MTg1NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man infrastructure"
+    }
+  ]
 }
